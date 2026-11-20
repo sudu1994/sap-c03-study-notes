@@ -141,7 +141,7 @@
 | **NLB** | <b>Netw</b>ork <b>Lo</b>ad <b>Bala</b>ncer |
 | **OAuth** | <b>Op</b>en <b>Authori</b>zation |
 | **OCSF** | <b>Op</b>en <b>Cyberse</b>curity <b>Sch</b>ema <b>Frame</b>work |
-| **OIDC** | <b>Ope</b>nID <b>Conn</b>ect |
+| **OIDC** | OpenID <b>Conn</b>ect |
 | **OLAP** | <b>Onl</b>ine <b>Analy</b>tical <b>Proce</b>ssing |
 | **OLTP** | <b>Onl</b>ine <b>Transa</b>ction <b>Proce</b>ssing |
 | **OS** | <b>Opera</b>ting <b>Sys</b>tem |

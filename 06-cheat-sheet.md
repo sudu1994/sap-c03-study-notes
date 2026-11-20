@@ -27,7 +27,7 @@
 | <b>Regul</b>ated <b>tena</b>nts <b>isol</b>ated, <b>oth</b>ers <b>che</b>ap | **Bridge model** ([<b>si</b>lo](00-architecture-basics.md#multi-tenancy-and-tenant-isolation) + <b>po</b>ol) |
 | <b>Ten</b>ant <b>c</b>an <b>on</b>ly <b>re</b>ad <b>o</b>wn <b>ite</b>ms | **[Attribute-Based Access Control [ABAC]](00-architecture-basics.md#least-privilege-abac-and-rbac) + `dynamodb:LeadingKeys`**, <b>ten</b>ant <b>cla</b>ims |
 | <b>P</b>er-<b>ten</b>ant <b>encry</b>ption | **Per-tenant Key Management Service (KMS) keys** |
-| <b>Gen</b>AI <b>gover</b>nance <b>acr</b>oss <b>tea</b>ms | **Service Control Policy (SCP) model allow-list + guardrail condition + application [inference profiles](00-architecture-basics.md#foundation-models-and-inference)** (<b>o</b>r <b>cent</b>ral <b>gate</b>way) |
+| GenAI <b>gover</b>nance <b>acr</b>oss <b>tea</b>ms | **Service Control Policy (SCP) model allow-list + guardrail condition + application [inference profiles](00-architecture-basics.md#foundation-models-and-inference)** (<b>o</b>r <b>cent</b>ral <b>gate</b>way) |
 | <b>Age</b>nt <b>wi</b>th <b>Op</b>en <b>Authori</b>zation (<b>OAu</b>th) <b>too</b>ls <b>o</b>n <b>beh</b>alf <b>o</b>f <b>use</b>rs | **AgentCore Runtime + Gateway + Identity** |
 | <b>Thous</b>ands <b>o</b>f <b>p</b>er-<b>cust</b>omer <b>mod</b>els | **SageMaker Multi-Model Endpoint (MME)** |
 | <b>Entitl</b>ement-<b>awa</b>re [<b>Retri</b>eval-<b>Augme</b>nted <b>Gener</b>ation [RAG]](00-architecture-basics.md#rag) | **KB metadata filters** / <b>p</b>er-<b>ten</b>ant KBs |
@@ -79,9 +79,9 @@
 | <b>O</b>rg <b>patc</b>hing | **Patch Manager patch policies** |
 | <b>Ke</b>ys <b>nev</b>er <b>i</b>n AWS / [<b>sovere</b>ignty](00-architecture-basics.md#data-sovereignty-and-residency) | **XKS**, <b>Reg</b>ion <b>de</b>ny, <b>Euro</b>pean <b>Sover</b>eign <b>Clo</b>ud |
 | <b>Bedr</b>ock <b>da</b>ta <b>sta</b>ys <b>i</b>n EU | **Geographic (EU) inference profile** |
-| <b>AWS</b>'s <b>compl</b>iance <b>repo</b>rts | **Artifact**; <b>o</b>ur <b>evid</b>ence → **Audit Manager** |
+| AWS's <b>compl</b>iance <b>repo</b>rts | **Artifact**; <b>o</b>ur <b>evid</b>ence → **Audit Manager** |
 | <b>Iden</b>tify <b>thre</b>ats <b>ear</b>ly | **Threat modeling ([Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Elevation of privilege [STRIDE]](00-architecture-basics.md#threat-modeling), Threat Composer)** |
-| <b>Blo</b>ck <b>top</b>ics/<b>ma</b>sk PII <b>i</b>n <b>Gen</b>AI | **Bedrock [Guardrails](00-architecture-basics.md#guardrails)** |
+| <b>Blo</b>ck <b>top</b>ics/<b>ma</b>sk PII <b>i</b>n GenAI | **Bedrock [Guardrails](00-architecture-basics.md#guardrails)** |
 | <b>Age</b>nt <b>acc</b>ess <b>wi</b>th <b>us</b>er <b>permis</b>sions | **AgentCore Identity** |
 | <b>Mana</b>ger <b>appr</b>oves <b>Artif</b>icial <b>Intell</b>igence (AI) <b>act</b>ion | **Step Functions task token** |
 
@@ -102,7 +102,7 @@
 | <b>Bedr</b>ock <b>throt</b>tling <b>with</b>out <b>buy</b>ing <b>capa</b>city | **Cross-Region inference profiles** |
 | <b>Sha</b>red EKS <b>co</b>st <b>p</b>er <b>te</b>am | **Split cost allocation data** |
 | <b>Sha</b>red <b>cos</b>ts <b>spl</b>it | **Cost Categories split charges** |
-| <b>Gen</b>AI [<b>charg</b>eback](00-architecture-basics.md#unit-economics-showback-and-chargeback) | **Application inference profiles + tags** |
+| GenAI [<b>charg</b>eback](00-architecture-basics.md#unit-economics-showback-and-chargeback) | **Application inference profiles + tags** |
 | <b>Unexp</b>ected <b>spe</b>nd | **Cost Anomaly Detection** |
 | <b>Enfo</b>rce <b>ta</b>gs <b>a</b>t <b>crea</b>tion | **SCP `aws:RequestTag`** + <b>t</b>ag <b>poli</b>cies |
 | <b>Unkn</b>own <b>acc</b>ess <b>patt</b>erns | **S3 Intelligent-Tiering** |
